@@ -24,3 +24,8 @@ Estoy en fase de aprendizaje: cada proyecto es una excusa para probar algo nuevo
 - ChatGPT e IA Generativa para Profesionales — Santander Open Academy, diciembre de 2026
 - [Introducción a la IA generativa — Google Skills, diciembre de 2026](https://www.skills.google/course_templates/536?locale=es)
 - IA Esencial: Primeros pasos y prompting — Santander Open Academy, diciembre de 2026
+
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+🔗 Conecta conmigo en [LinkedIn](https://www.linkedin.com/in/daniel-mayoral-dev/)
