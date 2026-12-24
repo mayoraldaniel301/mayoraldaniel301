@@ -1,3 +1,5 @@
+<img src="banner-daniel.png" alt="Daniel Mayoral" width="100%" />
+
 # ¡Hola! Soy Daniel Mayoral 👋
 
 Creador que está empezando a construir proyectos pequeños para aprender, un proyecto cada vez. 🚀
