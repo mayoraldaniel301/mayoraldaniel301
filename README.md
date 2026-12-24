@@ -13,3 +13,11 @@ Creador que está empezando a construir proyectos pequeños para aprender, un pr
 ## Aprendiendo
 
 Estoy en fase de aprendizaje: cada proyecto es una excusa para probar algo nuevo, equivocarme y mejorar. Iré subiendo aquí lo que vaya creando.
+
+## Certificaciones
+
+- Domina la IA con Gemini — Santander Open Academy (contenido de Google), mayo de 2026
+- [Claude 101 — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/8ef33c7c-420b-4e86-9244-999fb9d5dd88)
+- [Claude Code 101 — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/4a9d4d93-0ef7-4c6a-a5a8-507990618e56)
+- [Introduction to Claude Cowork — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/5853c241-1edf-4973-bc67-650276218b1f)
+- [AI Fluency: Framework and foundations — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/e4625a11-a482-44f8-85f8-2f010c7b7cff)
