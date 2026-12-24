@@ -21,3 +21,7 @@ Estoy en fase de aprendizaje: cada proyecto es una excusa para probar algo nuevo
 - [Claude Code 101 — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/4a9d4d93-0ef7-4c6a-a5a8-507990618e56)
 - [Introduction to Claude Cowork — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/5853c241-1edf-4973-bc67-650276218b1f)
 - [AI Fluency: Framework and foundations — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/e4625a11-a482-44f8-85f8-2f010c7b7cff)
+- ChatGPT e IA Generativa para Profesionales — Santander Open Academy, diciembre de 2026
+- [Introducción a la IA generativa — Google Skills, diciembre de 2026](https://www.skills.google/course_templates/536?locale=es)
+
+
