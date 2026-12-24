@@ -1,19 +1,13 @@
 # ¡Hola! Soy Daniel Mayoral 👋
 
-Creador de **Secret MDLR** 🎵, un proyecto de vídeos cortos con letras de rap urbano español traducidas al darija.
+Creador que está empezando a construir proyectos pequeños para aprender, un proyecto cada vez. 🚀
 
-## Qué hago
+## En qué estoy
 
-- 🎬 Edición de vídeo corto para redes sociales
-- 🌍 Traducción y adaptación de letras del español al darija
-- 🤖 Automatización de flujos de trabajo con inteligencia artificial y herramientas open source
+- 💻 Haciendo proyectos pequeños de programación para practicar y aprender haciendo
+- 🤖 Probando automatizaciones y herramientas con inteligencia artificial
+- 🎬 Edición de vídeo y creación de contenido
 
-## Secret MDLR en redes
+## Aprendiendo
 
-- 📸 Instagram: [@secret_mdlr](https://www.instagram.com/secret_mdlr/)
-- 🎵 TikTok: [@secret_mdlr2](https://www.tiktok.com/@secret_mdlr2)
-- ▶️ YouTube: [Secret MDLR (@Secret_mdlr2)](https://www.youtube.com/@Secret_mdlr2)
-
-## Herramientas
-
-Edición de vídeo, subtitulado, automatización con IA y herramientas open source para crear y publicar contenido de forma ágil.
+Estoy en fase de aprendizaje: cada proyecto es una excusa para probar algo nuevo, equivocarme y mejorar. Iré subiendo aquí lo que vaya creando.
