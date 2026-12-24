@@ -23,5 +23,4 @@ Estoy en fase de aprendizaje: cada proyecto es una excusa para probar algo nuevo
 - [AI Fluency: Framework and foundations — Anthropic (Claude Academy), diciembre de 2026](https://academy.claude.com/badges/e4625a11-a482-44f8-85f8-2f010c7b7cff)
 - ChatGPT e IA Generativa para Profesionales — Santander Open Academy, diciembre de 2026
 - [Introducción a la IA generativa — Google Skills, diciembre de 2026](https://www.skills.google/course_templates/536?locale=es)
-
-
+- IA Esencial: Primeros pasos y prompting — Santander Open Academy, diciembre de 2026
